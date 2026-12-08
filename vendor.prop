@@ -4,3 +4,11 @@ vendor.display.disable_hdr_lut_gen=1
 
 # Netflix
 ro.netflix.bsp_rev=Q845-14477-1
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x31FF
+
+# Sony USB product ID suffix (0x<mode>1FF, from Sony Open Devices' device tree): tama-common's
+# USB configs and XperiaParts USB mass storage build their product IDs from it
+ro.vendor.usb.pid_suffix=1FF
