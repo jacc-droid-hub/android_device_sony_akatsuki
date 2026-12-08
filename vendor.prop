@@ -12,3 +12,8 @@ ro.vendor.recovery.usb.adb.pid=0x31FF
 # Sony USB product ID suffix (0x<mode>1FF, from Sony Open Devices' device tree): tama-common's
 # USB configs and XperiaParts USB mass storage build their product IDs from it
 ro.vendor.usb.pid_suffix=1FF
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
+ro.vendor.xperiaparts.stock_density=560
+# XperiaParts: the panel's real density (~537 ppi), offered next to stock in the density switch
+ro.vendor.xperiaparts.panel_density=540
